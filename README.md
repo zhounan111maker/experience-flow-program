@@ -10,6 +10,7 @@
 
 - 主站：https://zhounan111maker.github.io/experience-flow-program/
 - 镜像：Cloudflare Pages（配置见 `DEPLOY.md`）
+- 印刷版（114 页 PDF）：https://github.com/zhounan111maker/experience-flow-program/releases/tag/v1.0.0
 - 可引用版本：Zenodo DOI（发布后补入本节）
 
 ## 十八个切口
