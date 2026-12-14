@@ -8,8 +8,9 @@
 
 ## 在线入口
 
-- 主站：`https://<owner>.github.io/<repo>/`
-- 备用镜像：Cloudflare Pages（见 `DEPLOY.md`）
+- 主站：https://zhounan111maker.github.io/experience-flow-program/
+- 镜像：Cloudflare Pages（配置见 `DEPLOY.md`）
+- 可引用版本：Zenodo DOI（发布后补入本节）
 
 ## 十八个切口
 
@@ -41,7 +42,7 @@
 
 ## 引用
 
-见 `CITATION.cff`。正式引用请使用 Zenodo DOI（发布后补入）。
+见 `CITATION.cff`。正式引用请使用 Zenodo DOI；DOI 生成后本行将替换为具体编号。
 
 ## 许可
 
